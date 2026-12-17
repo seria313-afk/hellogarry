@@ -1,0 +1,6 @@
+[
+  {"id":"front_key","name":"Front key","kind":"key","spawn_room":"kitchen","opens":"front_door","source":"gmod_prop","model":null},
+  {"id":"red_key","name":"Red key","kind":"key","spawn_room":"living_room","opens":"upstairs_hall","source":"gmod_prop","model":null},
+  {"id":"basement_key","name":"Basement key","kind":"key","spawn_room":"upstairs_hall","opens":"basement","source":"gmod_prop","model":null},
+  {"id":"crate","name":"Stackable crate","kind":"prop","spawn_room":"living_room","opens":null,"source":"gmod_prop","model":null}
+]

@@ -1,0 +1,7 @@
+[
+  {"id":"front_door","name":"Front door","locked":true,"key_item":"front_key","is_exit":false},
+  {"id":"living_room","name":"Living room","locked":false,"key_item":null,"is_exit":false},
+  {"id":"kitchen","name":"Kitchen","locked":false,"key_item":null,"is_exit":false},
+  {"id":"upstairs_hall","name":"Upstairs hall","locked":true,"key_item":"red_key","is_exit":false},
+  {"id":"basement","name":"Basement door","locked":true,"key_item":"basement_key","is_exit":true}
+]

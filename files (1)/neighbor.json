@@ -1,0 +1,3 @@
+[
+  {"id":"neighbor","model_source":null,"voice_source":null,"footstep_source":null,"walk_speed":110,"chase_speed":210,"hearing_radius":600,"sight_range":900,"sight_fov":110,"catch_distance":48,"investigate_seconds":6,"states":["patrol","investigate","chase","search"]}
+]

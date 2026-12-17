@@ -1,0 +1,8 @@
+[
+  {"id":"load_sheets","gmod_hook":"Initialize","purpose":"read all sheets","verified":false},
+  {"id":"spawn_world","gmod_hook":"InitPostEntity","purpose":"place keys, crates, neighbor","verified":false},
+  {"id":"neighbor_think","gmod_hook":"Think","purpose":"neighbor state machine","verified":false},
+  {"id":"noise","gmod_hook":"EntityEmitSound","purpose":"noise wakes the neighbor","verified":false},
+  {"id":"pickup","gmod_hook":"KeyPress","purpose":"use key to pick up / open door","verified":false},
+  {"id":"win_lose","gmod_hook":"PlayerDeath","purpose":"caught resets round, basement opens win","verified":false}
+]

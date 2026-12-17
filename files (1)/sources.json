@@ -1,0 +1,6 @@
+[
+  {"id":"neighbor_model","game":"custom-hello-neighbor","path_in_game_folder":null,"kind":"model","verified":false},
+  {"id":"neighbor_voice","game":"custom-hello-neighbor","path_in_game_folder":null,"kind":"sound","verified":false},
+  {"id":"house_map","game":"garrys-mod","path_in_game_folder":null,"kind":"map","verified":false},
+  {"id":"physgun_toolgun","game":"garrys-mod","path_in_game_folder":"garrysmod/gamemodes/sandbox","kind":"weapons","verified":false}
+]
